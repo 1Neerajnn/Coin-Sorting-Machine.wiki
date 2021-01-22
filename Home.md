@@ -1,6 +1,10 @@
 # Need Statement
   coin sorting machine
 
+# Introduction to our project
+Counting of coins is a tedious task when coins collection are large. Say for example in banks,temples,Bus depots etc. They are spending a lot of time and strain for counting their collections.Usually the method they are adopting first is to seperate the coins in each denomination then count the total in each denomination finally the totals of each denominations are added to get the grand total.
+     
+
 # Question & Answer
 |Sl.No.|Questions|Answers|Objective/Function/Contrains|
 |----|-----------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------|--------------------------|
@@ -48,6 +52,9 @@
 |1|The machine should display the amount after counting|
 |2|The machine should be able to store coins safely after counting|
 |3|The machine should indicate the process completion by alarm signal|
+
+# 1.6 Problem Statement
+
 
 
 

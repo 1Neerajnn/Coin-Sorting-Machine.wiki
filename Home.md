@@ -23,7 +23,7 @@
 |3|Cost	of the Machine|should be built with minimum budget|
 |4|No of coins to be sorted?|The machine should sort atleast 25 coins per minute| |
 |5|Materials to be used|Materials used to build, must be non toxic and light weight|
-# 1.3 Objectives
+# 1.3 Identifying clients Objectives
 |Sl.No.|Objectives|
 |---|-----------------------------------------------------------------------------------------------------|
 |1|The machine should sort and count by itself|
@@ -32,6 +32,23 @@
 |4|The machine should be safe and easy to use|
 |5| The machine should be efficient|
 |6|The machine should be automatic|
+
+# 1.4 Constraints
+|Sl.No.|Constraints|
+|----|----------------------------------------------------------------------------------------------|
+|1|The cost of the machine should not exceed above 4k|
+|2|The machine should count atleast 25 coins per minute|
+|3|The size of the machine should be          |
+|4|The machine should be built within the restricted time period|
+|5|The machine should be built using given materials|
+
+# 1.5 Functions
+|Sl No.|Functions|
+|---|----------------------------------------------------------------------------------------------|
+|1|The machine should display the amount after counting|
+|2|The machine should be able to store coins safely after counting|
+|3|The machine should indicate the process completion by alarm signal|
+
 
 
 
